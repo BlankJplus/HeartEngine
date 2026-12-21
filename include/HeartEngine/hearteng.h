@@ -9,8 +9,6 @@ Credits:
 */
 #include <SDL3/SDL.h>
 #include <webgpu/webgpu.h>
-#define MINIAUDIO_IMPLEMENTATION
-#include "miniaudio.h"
 #include <enet/enet.h>
 
 /*mains structs for HeartEngine
@@ -52,9 +50,9 @@ typedef struct{
     bool setMemory;
 }Heart_Sound;
 
-typedef struct Heart_Network{
+typedef struct{
     bool setMemory;
-};
+}Heart_Network;
 
 typedef struct{
   Heart_Window window; 
@@ -85,8 +83,6 @@ bool htedefineEventType(SDL_EventType* type, void (*action)(void));
 
 bool htedefineEventScan(SDL_Scancode* scan, void (*action)(void));
 
-void hteplaySound(HeartEngine* heart);
-
 void htecreateServer(HeartEngine* heart);
 
 void htecreateServerClient(HeartEngine* heart);
@@ -102,8 +98,6 @@ void hteconnectServer(HeartEngine* heart);
 void hteWindowRelease();
 
 void hteHardwareRelease();
-
-void hteSoundRelease();
 
 void hteServerClientRelease();
 

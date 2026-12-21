@@ -4,6 +4,7 @@ Copyright for BlankJplus - Apache 2.0
 */
 #include "hmemorytype.h"
 #include <stdlib.h>
+#include <stdbool.h>
 /*Main header for memory of HeartEngine
 */
 typedef enum{
@@ -47,9 +48,9 @@ void htepresetMemory(int index, HAction_Type* type);
 
 void htesetMemory(size_t* memory, HAction_Type* type, ...);
 
-void htesetGroupMemory(HStack_Item&, ...);
+void htesetGroupMemory(HStack_Item*, ...);
 
-void hteeditMemory(int index, HStack_Item& item);
+void hteeditMemory(int index, HStack_Item* item);
 
 void htepossetMemory(int index, size_t* memory);
 

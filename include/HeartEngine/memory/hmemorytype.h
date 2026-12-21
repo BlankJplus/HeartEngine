@@ -2,7 +2,7 @@
 /*
 Copyright for BlankJplus - Apache 2.0
 */
-
+/*
 typedef enum{
     ONEKB = 1024,
     FIVEKB = 5 * ONEKB,
@@ -419,3 +419,4 @@ typedef enum{
     TWYMB = 20 * ONEMG,
     TWFMG = 1ULL * 1024 * ONEMG //1GB
 }HMemory_MB;
+*/

@@ -1,6 +1,6 @@
-#include <hearteng.h>
-#include <linux/undergraund.h>
-#include <windows/undergraund.h>
+#include <HeartEngine/hearteng.h>
+//#include <linux/undergraund.h>
+//#include <windows/undergraund.h>
 
 /*
 Copyright for BlankJplus - Apache 2.0
@@ -11,7 +11,7 @@ Credits:
     team enet{}
 */
 
-bool initHeart(){}
+bool initHeart(){return true;}
 
 void htecreateWindow(HeartEngine* heart){}
 
@@ -27,11 +27,9 @@ void htesetColorInSurface(HeartEngine* heart){}
 
 void htesetIconApp(HeartEngine* heart){}
 
-bool htedefineEventType(SDL_EventType* type, void (*action)(void)){}
+bool htedefineEventType(SDL_EventType* type, void (*action)(void)){return true;}
 
-bool htedefineEventScan(SDL_Scancode* scan, void (*action)(void)){}
-
-void hteplaySound(HeartEngine* heart){}
+bool htedefineEventScan(SDL_Scancode* scan, void (*action)(void)){return true;}
 
 void htecreateServer(HeartEngine* heart){}
 
@@ -47,9 +45,7 @@ void hteconnectServer(HeartEngine* heart){}
 
 void hteWindowRelease(){}
 
-void hteHardwareRelease()
-
-void hteSoundRelease(){}
+void hteHardwareRelease(){}
 
 void hteServerClientRelease(){}
 

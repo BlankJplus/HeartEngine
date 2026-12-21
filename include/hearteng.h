@@ -13,12 +13,13 @@ Credits:
 #include "miniaudio.h"
 #include <enet/enet.h>
 
-//mains structs for HeartEngine
-
+/*mains structs for HeartEngine
+*/
 typedef struct{
     SDL_Window* window;
     int width;
     int height;
+    bool setMemory;
 }Heart_Window;
 
 typedef enum{
@@ -41,15 +42,19 @@ typedef struct{
     WGPURenderPassEncoder renderPass;
     WGPUTextureFormat surfaceFormat;
     Heart_Color color;
+    bool setMemory;
 }Heart_WGpu;
 
 typedef struct{
     char* pathFile;
     int volume;
     int speed;
+    bool setMemory;
 }Heart_Sound;
 
-typedef struct Heart_Network;
+typedef struct Heart_Network{
+    bool setMemory;
+};
 
 typedef struct{
   Heart_Window window; 
@@ -73,6 +78,8 @@ void htesendCommand(HeartEngine* heart);
 void htecreateSurface(HeartEngine* heart);
 
 void htesetColorInSurface(HeartEngine* heart);
+
+void htesetIconApp(HeartEngine* heart);
 
 bool htedefineEventType(SDL_EventType* type, void (*action)(void));
 
